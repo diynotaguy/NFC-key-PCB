@@ -8,3 +8,4 @@ An NFC tag PCB which is shaped like a key so that it can be a physical key as we
 
 # BOM:
 Total price to order from JLCPCB: $16.94
+The BOM file contains the specific parts needed.
