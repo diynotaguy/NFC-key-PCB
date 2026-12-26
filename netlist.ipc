@@ -1,0 +1,36 @@
+P  JOB   NFC-business-card-PCB                                                  
+P  CODE  00                                                                     
+P  UNITS CUST 0                                                                 
+P  arrayDim   N                                                                 
+P  VER   IPC-D-356A                                                             
+P  IMAGE PRIMARY                                                                
+P  NNAMEM0000 unconnected-(U1-FD-Pad4)                                          
+P  NNAMEM0001 unconnected-(U1-SCL-Pad3)                                         
+P  NNAMEM0002 unconnected-(U1-SDA-Pad5)                                         
+327M0000            U1    -4          A01X+046575Y-037441X0087Y0157R090 S2      
+327M0001            U1    -3          A01X+046614Y-037205X0157Y0087R090 S2      
+327M0002            U1    -5          A01X+046614Y-037677X0157Y0087R090 S2      
+317NET-(D1-A)       VIA        MD0118PA00X+045866Y-037008X0236Y0000R000 S3      
+317NET-(D1-A)       VIA        MD0118PA00X+067913Y-036614X0236Y0000R000 S3      
+327NET-(D1-A)       D1    -2          A01X+068307Y-037008X0384Y0551R270 S2      
+327NET-(D1-A)       R1    -2          A01X+044951Y-037116X0315Y0374R270 S2      
+317NET-(D1-K)       VIA        MD0118PA00X+047047Y-036850X0236Y0000R000 S3      
+317NET-(D1-K)       VIA        MD0118PA00X+067717Y-037205X0236Y0000R000 S3      
+327NET-(D1-K)       D1    -1          A01X+068307Y-037746X0384Y0551R270 S2      
+327NET-(D1-K)       C1    -1          A01X+042805Y-037746X0354Y0374R270 S2      
+327NET-(D1-K)       U1    -2          A01X+046811Y-037205X0157Y0087R090 S2      
+317NET-(U1-LA)      VIA        MD0118PA00X+047402Y-037205X0236Y0000R000 S3      
+317NET-(U1-LA)      VIA        MD0118PA00X+048031Y-037205X0236Y0000R000 S3      
+327NET-(U1-LA)      U1    -1          A01X+047008Y-037205X0157Y0087R090 S2      
+327NET-(U1-LA)      AE1   -1          A01X+057571Y-032358X0295Y0118R270 S2      
+317NET-(U1-LB)      VIA        MD0118PA00X+047402Y-037756X0236Y0000R000 S3      
+317NET-(U1-LB)      VIA        MD0118PA00X+049803Y-037795X0236Y0000R000 S3      
+327NET-(U1-LB)      U1    -8          A01X+047047Y-037441X0087Y0157R090 S2      
+317NET-(U1-LB)      AE1   -2    D0118PA00X+058071Y-033858X0318Y0318R000 S0      
+317NET-(U1-VCC)     VIA        MD0118PA00X+046063Y-037992X0236Y0000R000 S3      
+317NET-(U1-VCC)     VIA        MD0118PA00X+045402Y-037725X0236Y0000R000 S3      
+327NET-(U1-VCC)     R1    -1          A01X+044951Y-037766X0315Y0374R270 S2      
+327NET-(U1-VCC)     C1    -2          A01X+042805Y-037136X0354Y0374R270 S2      
+327NET-(U1-VCC)     U1    -6          A01X+046811Y-037677X0157Y0087R090 S2      
+327NET-(U1-VCC)     U1    -7          A01X+047008Y-037677X0157Y0087R090 S2      
+999                                                                             
